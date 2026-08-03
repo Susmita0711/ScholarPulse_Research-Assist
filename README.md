@@ -2,7 +2,7 @@
 
 ScholarPulse is an AI-powered research assistant that helps students, researchers, and professionals understand research papers faster using Google Gemini AI. Upload research papers to generate concise summaries, extract key insights, explain complex concepts, identify research gaps, suggest future research directions, and interact with your documents through an intelligent AI chat.
 
-🌐 **Live Demo:** 
+🌐 **Live Demo:** https://scholar-pulse-research-assist.vercel.app/
 
 ---
 
@@ -27,7 +27,7 @@ ScholarPulse is an AI-powered research assistant that helps students, researcher
 ## 🌐 Live Demo
 
 **Try ScholarPulse here:**  
-👉 
+👉 https://scholar-pulse-research-assist.vercel.app/
 
 ---
 
