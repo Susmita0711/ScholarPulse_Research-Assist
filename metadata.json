@@ -1,0 +1,6 @@
+{
+  "name": "AI Research Paper Assistant",
+  "description": "Full-stack AI assistant for analyzing research papers, extracting key findings, generating summaries, explaining complex concepts, asking paper Q&A, and creating quizzes and flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
