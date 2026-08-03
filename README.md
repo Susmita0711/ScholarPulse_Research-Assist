@@ -30,6 +30,10 @@ ScholarPulse is an AI-powered research assistant that helps students, researcher
 👉 https://scholar-pulse-research-assist.vercel.app/
 
 ---
+## Interface 
+<img width="1792" height="901" alt="image" src="https://github.com/user-attachments/assets/dd4d30cb-2e95-4177-b158-869abd46692f" />
+<img width="1836" height="856" alt="image" src="https://github.com/user-attachments/assets/6307aa4e-eecb-45fd-887b-5c3786ac94a5" />
+
 
 ## 🛠️ Tech Stack
 
