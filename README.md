@@ -1,83 +1,181 @@
-# ScholarPulse AI — Research Paper Assistant
+# 📄 ScholarPulse – AI Research Paper Assistant
 
-An intelligent full-stack AI research assistant powered by **React, Express, PDF-Parse, Multer**, and the **Google Gemini 3.6 Flash API**. ScholarPulse AI transforms dense academic literature into crisp executive summaries, multi-tier concept explanations, structured key findings, gap analysis, grounded Q&A chat, and interactive quizzes and revision flashcards.
+ScholarPulse is an AI-powered research assistant that helps students, researchers, and professionals understand research papers faster using Google Gemini AI. Upload research papers to generate concise summaries, extract key insights, explain complex concepts, identify research gaps, suggest future research directions, and interact with your documents through an intelligent AI chat.
 
-![Theme](https://img.shields.io/badge/UI-Premium_Light_Theme-f8bbd0)
-![Model](https://img.shields.io/badge/AI-Google_Gemini_3.6_Flash-amber400)
-![Stack](https://img.shields.io/badge/Stack-React_19_|_Express_|_Tailwind_v4-purple200)
+🌐 **Live Demo:** 
 
 ---
 
-## 🌟 Key Features
+## ✨ Features
 
-- **📄 Drag & Drop PDF Processing**: Upload research papers (up to 15MB) or choose pre-indexed benchmark papers (*Attention Is All You Need*, *GraphCast Weather AI*).
-- **✨ Short & Detailed AI Summaries**: Crisp 2-sentence executive summary, 4 key takeaways, and deep dive into background, methodology, experimental results, and conclusion.
-- **💡 Multi-Level Concept Explainer**: Translate equations, algorithms, or domain jargon into ELI5 (Beginner), Undergraduate, or PhD Specialist explanations with real-world analogies.
-- **🔍 Key Findings Extraction**: Categorized scientific breakthroughs (Methodology, Empirical Results, Theoretical Insights) with impact ratings out of 10.
-- **🎯 Research Gap & Future Work Analysis**: Uncover dataset limitations, computational bottlenecks, and actionable thesis proposals for future study.
-- **💬 Grounded Q&A Chat**: Interactive multi-turn chat grounded directly in the paper's extracted text.
-- **🧠 Interactive Quizzes & 3D Flashcards**: Test comprehension with auto-generated multiple-choice quizzes (with instant feedback & celebratory confetti) and 3D flip flashcards.
-- **📥 One-Click PDF Export**: Download beautifully formatted summary reports using `jsPDF`.
+- 📄 Upload research papers (PDF)
+- 🤖 AI-powered research paper summarization
+- 💡 Explain complex concepts in simple language
+- 📝 Extract key points and important findings
+- 🔍 Identify research gaps
+- 🚀 Suggest future research directions
+- 💬 Chat with uploaded research papers
+- 📚 Extract important keywords and definitions
+- 📋 Generate quick revision notes
+- 📥 Download AI-generated summaries
+- 🔐 Secure authentication
+- 🌙 Light & Dark Mode
+- 📱 Fully responsive design
 
 ---
 
-## 🚀 Tech Stack
+## 🌐 Live Demo
+
+**Try ScholarPulse here:**  
+👉 
+
+---
+
+## 🛠️ Tech Stack
 
 ### Frontend
-- **Framework**: React 18 / 19 + Vite
-- **Styling**: Tailwind CSS v4 (Soft pink `#F8BBD0`, warm yellow `#FFE082`, soft lavender `#EDE7F6`, glassmorphic cards)
-- **Icons**: Lucide React
-- **Animations & Effects**: Framer Motion & Canvas Confetti
-- **Document Export**: jsPDF
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- React Router
 
 ### Backend
-- **Server**: Node.js + Express
-- **PDF Parser**: Multer (in-memory buffer handling) + `pdf-parse`
-- **AI Engine**: `@google/genai` (Gemini 3.6 Flash)
+- Node.js
+- Express.js
+- Google Gemini API
+
+### Database
+- Supabase
+
+### Authentication
+- Supabase Authentication
+- Google OAuth
+
+### Deployment
+- Google AI Studio
+- Render
 
 ---
 
-## 🛠️ Getting Started
 
-### Prerequisites
-- Node.js 18+
-- A Google Gemini API Key
+## 🧠 AI Capabilities
 
-### Environment Setup
-Create a `.env` or configure your environment variables:
-```env
-GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+- 📄 Research paper summarization
+- 💡 Explain complex concepts in simple language
+- 📝 Extract key findings
+- 🔍 Research gap detection
+- 🚀 Future research suggestions
+- 💬 AI chat with uploaded research papers
+- 📚 Keyword & definition extraction
+- 📋 Quick revision notes generation
+
+---
+
+## 🚀 Future Enhancements
+
+- 📑 Multi-paper comparison
+- 📖 AI literature review generation
+- 📚 Citation & reference generation
+- 📄 Support for DOCX and PPT files
+- 🌍 Multi-language support
+- ☁️ Cloud synchronization
+- 📥 Export summaries as PDF
+- 🎤 Voice-enabled AI assistant
+
+---
+
+# 🚀 Getting Started
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/Susmita0711/ScholarPulse.git
+
+cd ScholarPulse
 ```
 
-### Running Locally
-```bash
-# Install dependencies
-npm install
+## Install Dependencies
 
-# Start the dev server (Express + Vite)
+### Frontend
+
+```bash
+cd client
+npm install
+```
+
+### Backend
+
+```bash
+cd ../server
+npm install
+```
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file inside the backend folder.
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+SUPABASE_URL=your_supabase_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+JWT_SECRET=your_secret_key
+```
+
+---
+
+## ▶️ Run the Project
+
+### Start Frontend
+
+```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+### Start Backend
+
+```bash
+npm run dev
+```
 
 ---
 
-## 📡 API Routes
+## 🤝 Contributing
 
-| Method | Endpoint | Description |
-| shadow | --- | --- |
-| `GET` | `/api/sample-papers` | Retrieves pre-loaded landmark sample papers |
-| `POST` | `/api/upload-pdf` | Parses uploaded PDF and returns structured paper object |
-| `POST` | `/api/summarize` | Generates short & detailed AI summary |
-| `POST` | `/api/explain-concept` | Multi-level concept explanation (ELI5 / Undergrad / PhD) |
-| `POST` | `/api/extract-findings` | Extracts categorized scientific findings & impact scores |
-| `POST` | `/api/find-gaps` | Identifies methodology gaps & dataset limitations |
-| `POST` | `/api/future-work` | Formulates actionable thesis project proposals |
-| `POST` | `/api/chat` | Grounded Q&A conversation with paper text context |
-| `POST` | `/api/generate-quiz` | Formulates 5-question multiple choice quiz |
-| `POST` | `/api/generate-flashcards` | Generates 3D revision flashcards |
+Contributions are welcome!
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Commit your changes.
+4. Push your branch.
+5. Open a Pull Request.
 
 ---
 
 ## 📄 License
-Apache-2.0 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## 👩‍💻 Author
+
+**Susmita Hazra**
+
+- 🔗 GitHub: https://github.com/Susmita0711
+- 💼 LinkedIn: https://www.linkedin.com/in/susmita0711
+
+---
+
+## ⭐ Support
+
+If you found **ScholarPulse** helpful, please consider giving this repository a ⭐ on GitHub.
+
+Your support motivates future improvements and open-source AI projects.
+
+---
+
+**Built with ❤️ using React, Node.js, Supabase, and Google Gemini AI.**
